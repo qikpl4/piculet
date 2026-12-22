@@ -1,0 +1,13 @@
+--- a/rpmio/rpmglob.cc	2026-12-21 15:23:26.904569195 -0500
++++ b/rpmio/rpmglob.cc	2026-12-21 15:23:26.904569195 -0500
+@@ -78,6 +78,10 @@
+ 	goto exit;
+     }
+ 
++    /* musl does not implement brace expansion; treat the flag as a no-op */
++#ifndef GLOB_BRACE
++#define GLOB_BRACE 0
++#endif
+     gflags |= GLOB_BRACE;
+     if (home != NULL && strlen(home) > 0) 
+ 	gflags |= GLOB_TILDE;

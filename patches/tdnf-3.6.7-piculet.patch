@@ -1,0 +1,54 @@
+diff -ruN a/CMakeLists.txt b/CMakeLists.txt
+--- a/CMakeLists.txt	2026-12-21 17:52:22.420477786 -0500
++++ b/CMakeLists.txt	2026-12-21 17:52:22.448477720 -0500
+@@ -52,6 +52,8 @@
+ find_package(PkgConfig REQUIRED)
+ pkg_check_modules(RPM REQUIRED rpm)
+ find_package(OpenSSL REQUIRED)
++# LibreSSL providers put EVP_* in libcrypto, not libssl.
++set(OPENSSL_LIBRARIES ${OPENSSL_LIBRARIES} crypto)
+ pkg_check_modules(EXPAT REQUIRED expat)
+ pkg_check_modules(SQLITE3 sqlite3)
+ include_directories(${RPM_INCLUDE_DIRS})
+diff -ruN a/etc/tdnf/tdnf.conf b/etc/tdnf/tdnf.conf
+--- a/etc/tdnf/tdnf.conf	2026-12-21 17:53:35.712332322 -0500
++++ b/etc/tdnf/tdnf.conf	2026-12-21 17:53:35.712332322 -0500
+@@ -1,5 +1,6 @@
+ [main]
+-gpgcheck=1
++gpgcheck=0
++distroverpkg=piculet-release
+ installonly_limit=3
+ clean_requirements_on_remove=1
+ repodir=/etc/yum.repos.d
+diff -ruN a/plugins/CMakeLists.txt b/plugins/CMakeLists.txt
+--- a/plugins/CMakeLists.txt	2026-12-21 17:52:22.452477712 -0500
++++ b/plugins/CMakeLists.txt	2026-12-21 17:52:22.452477712 -0500
+@@ -6,5 +6,4 @@
+ # of the License are located in the COPYING file of this distribution.
+ #
+ 
+-add_subdirectory("repogpgcheck")
+ add_subdirectory("metalink")
+diff -ruN a/plugins/metalink/api.c b/plugins/metalink/api.c
+--- a/plugins/metalink/api.c	2026-12-21 17:52:22.452477712 -0500
++++ b/plugins/metalink/api.c	2026-12-21 17:52:22.456477702 -0500
+@@ -8,7 +8,6 @@
+ 
+ #include "includes.h"
+ #include "config.h"
+-#include <gpgme.h>
+ 
+ TDNF_PLUGIN_INTERFACE _interface = {0};
+ 
+diff -ruN a/tools/cli/lib/CMakeLists.txt b/tools/cli/lib/CMakeLists.txt
+--- a/tools/cli/lib/CMakeLists.txt	2026-12-21 17:55:51.952191240 -0500
++++ b/tools/cli/lib/CMakeLists.txt	2026-12-21 17:55:51.952191240 -0500
+@@ -30,6 +30,7 @@
+ )
+ 
+ target_link_libraries(${LIB_TDNF_CLI}
++    ${LIB_TDNF}
+     ${LIB_TDNF_JSONDUMP}
+ )
+ 
