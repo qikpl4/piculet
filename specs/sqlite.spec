@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        SQLite library and command line shell
 License:        Public Domain
 URL:            https://www.sqlite.org/
-Source0:        sqlite-autoconf-3500000.tar.gz
+Source0:        https://www.sqlite.org/2025/sqlite-autoconf-3500000.tar.gz
 BuildRequires:  cc
 
 %description

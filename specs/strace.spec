@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        System call trace utility
 License:        LGPL-2.1-or-later AND GPL-2.0-or-later
 URL:            https://strace.io/
-Source0:        strace-7.3.tar.xz
+Source0:        https://github.com/strace/strace/releases/download/v7.3/strace-7.3.tar.xz
 Patch0:         strace-7.3-linux-7.4.patch
 BuildRequires:  cc
 

@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Fast, scalable, distributed revision control system
 License:        GPL-2.0-only
 URL:            https://git-scm.com/
-Source0:        git-2.56.1.tar.xz
+Source0:        https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz
 BuildRequires:  cc pkgconf curl
 Requires:       curl zlib libressl
 

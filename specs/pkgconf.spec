@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Package compiler and linker metadata toolkit
 License:        ISC
 URL:            https://distfiles.ariadne.space/pkgconf/
-Source0:        pkgconf-3.0.11.tar.xz
+Source0:        https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.11.tar.xz
 BuildRequires:  cc
 
 %description

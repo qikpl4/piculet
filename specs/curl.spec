@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Command line tool for transferring data with URLs
 License:        curl
 URL:            https://curl.se/
-Source0:        curl-8.24.0.tar.xz
+Source0:        https://curl.se/download/curl-8.24.0.tar.xz
 BuildRequires:  cc pkgconf
 Requires:       zlib libressl zstd
 

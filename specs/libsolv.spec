@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Rule-based dependency solver library
 License:        BSD-3-Clause
 URL:            https://github.com/openSUSE/libsolv
-Source0:        libsolv-0.7.42.tar.gz
+Source0:        https://github.com/openSUSE/libsolv/archive/refs/tags/0.7.42.tar.gz
 BuildRequires:  cc cmake ninja pkgconf expat zlib zstd xz bzip2 libressl rpm
 
 %description

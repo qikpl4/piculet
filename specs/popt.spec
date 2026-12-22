@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        C library for parsing command line parameters
 License:        MIT
 URL:            https://rpm.org/
-Source0:        popt-1.19.tar.gz
+Source0:        https://ftp.osuosl.org/pub/blfs/conglomeration/popt/popt-1.19.tar.gz
 BuildRequires:  cc
 
 %description

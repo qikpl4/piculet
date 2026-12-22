@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Free TLSv1.3/SSLv2.0 and cryptography library
 License:        ISC AND OpenSSL
 URL:            https://www.libressl.org/
-Source0:        libressl-4.4.1.tar.gz
+Source0:        https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-4.4.1.tar.gz
 BuildRequires:  cc
 
 %description

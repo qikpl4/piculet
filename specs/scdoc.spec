@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Tool for generating man pages from a markdown-like syntax
 License:        MIT
 URL:            https://git.sr.ht/~sircmpwn/scdoc
-Source0:        scdoc-1.11.5.tar.gz
+Source0:        https://git.sr.ht/~sircmpwn/scdoc/archive/1.11.5.tar.gz
 BuildRequires:  cc
 
 %description

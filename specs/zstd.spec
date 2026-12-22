@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Zstandard compression and decompression library and tools
 License:        BSD-3-Clause AND GPL-2.0-only
 URL:            https://facebook.github.io/zstd/
-Source0:        zstd-1.5.7.tar.gz
+Source0:        https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz
 BuildRequires:  cc
 
 %description

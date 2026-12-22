@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Fast neofetch-like system information tool
 License:        MIT
 URL:            https://github.com/fastfetch-cli/fastfetch
-Source0:        fastfetch-2.73.1.tar.gz
+Source0:        https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.73.1.tar.gz
 BuildRequires:  cc cmake ninja pkgconf
 
 %description

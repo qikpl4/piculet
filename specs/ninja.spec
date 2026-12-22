@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Small, fast build system
 License:        Apache-2.0
 URL:            https://ninja-build.org/
-Source0:        v1.12.1.tar.gz
+Source0:        https://github.com/ninja-build/ninja/archive/refs/tags/v1.12.1.tar.gz
 BuildRequires:  cc cmake ninja
 
 %description

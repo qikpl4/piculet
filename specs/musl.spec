@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        musl C library (x86_64)
 License:        MIT
 URL:            https://musl.libc.org/
-Source0:        musl-upstream-1.2.6.tar.gz
+Source0:        https://salsa.debian.org/reiner/musl/-/archive/upstream/1.2.6/musl-upstream-1.2.6.tar.gz?ref_type=tags
 BuildRequires:  cc
 
 %description

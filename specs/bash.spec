@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        GNU Bourne-Again SHell
 License:        GPL-3.0-or-later
 URL:            https://www.gnu.org/software/bash/
-Source0:        bash-5.3.tar.gz
+Source0:        https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz
 BuildRequires:  cc
 
 %description

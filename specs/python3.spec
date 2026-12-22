@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Python 3 interpreter and standard library
 License:        PSF-2.0
 URL:            https://www.python.org/
-Source0:        Python-3.14.11.tar.xz
+Source0:        https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tar.xz
 BuildRequires:  cc
 
 %description

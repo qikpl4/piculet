@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        GNU Make build automation tool
 License:        GPL-3.0-or-later
 URL:            https://www.gnu.org/software/make/
-Source0:        make-4.4.1.tar.gz
+Source0:        https://ftp.gnu.org/gnu/make/make-4.4.1.tar.gz
 BuildRequires:  cc
 
 %description

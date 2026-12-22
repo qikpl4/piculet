@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        LLVM C/C++ runtimes: compiler-rt builtins, libunwind, libc++ and libc++abi
 License:        Apache-2.0 WITH LLVM-exception AND MIT
 URL:            https://llvm.org/
-Source0:        llvm-project-23.1.8.src.tar.xz
+Source0:        https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/llvm-project-23.1.8.src.tar.xz
 BuildRequires:  cc llvm
 
 %description

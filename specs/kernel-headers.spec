@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        User-space API headers for Linux 7.4
 License:        GPL-2.0 WITH Linux-syscall-note
 URL:            https://www.kernel.org/
-Source0:        linux-7.4.tar.xz
+Source0:        https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz
 BuildRequires:  cc
 
 %description

@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        The file utility determines the file type
 License:        BSD-2-Clause
 URL:            https://www.darwinsys.com/file/
-Source0:        file-5.46.tar.gz
+Source0:        https://astron.com/pub/file/file-5.46.tar.gz
 BuildRequires:  cc
 
 %description

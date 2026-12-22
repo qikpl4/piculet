@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Embeddable lightweight scripting language
 License:        MIT
 URL:            https://www.lua.org/
-Source0:        lua-5.4.7.tar.gz
+Source0:        https://www.lua.org/ftp/lua-5.4.7.tar.gz
 BuildRequires:  cc
 
 %description

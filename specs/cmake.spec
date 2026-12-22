@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Cross-platform make system
 License:        BSD-3-Clause
 URL:            https://cmake.org/
-Source0:        cmake-3.31.6.tar.gz
+Source0:        https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6.tar.gz
 BuildRequires:  cc cmake ninja
 
 %description

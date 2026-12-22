@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Library for handling streaming archive formats
 License:        BSD-2-Clause
 URL:            https://www.libarchive.org/
-Source0:        libarchive-3.8.1.tar.gz
+Source0:        https://github.com/libarchive/libarchive/releases/download/v3.8.1/libarchive-3.8.1.tar.gz
 BuildRequires:  cc pkgconf
 Requires:       zlib bzip2 xz zstd
 

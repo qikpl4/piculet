@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Tiny Dandified YUM package manager
 License:        LGPL-2.1-or-later
 URL:            https://github.com/vmware/tdnf
-Source0:        tdnf-3.6.7.tar.gz
+Source0:        https://github.com/vmware/tdnf/archive/refs/tags/v3.6.7.tar.gz
 Patch0:         tdnf-3.6.7-piculet.patch
 Requires:       rpm libsolv expat libressl curl
 

@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Lists open files for running Unix processes
 License:        ISC
 URL:            https://github.com/lsof-org/lsof
-Source0:        lsof-4.99.7.tar.gz
+Source0:        https://github.com/lsof-org/lsof/releases/download/4.99.7/lsof-4.99.7.tar.gz
 BuildRequires:  cc pkgconf
 
 %description

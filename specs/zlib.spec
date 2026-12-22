@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Compression and decompression library
 License:        Zlib
 URL:            https://zlib.net/
-Source0:        zlib-1.3.1.tar.gz
+Source0:        https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz
 BuildRequires:  cc
 
 %description

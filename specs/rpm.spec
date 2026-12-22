@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        The RPM package manager
 License:        GPL-2.0-or-later AND LGPL-2.1-or-later
 URL:            https://rpm.org/
-Source0:        rpm-6.1.1-release.tar.gz
+Source0:        https://github.com/rpm-software-management/rpm/archive/refs/tags/rpm-6.1.1-release.tar.gz
 Patch0:         rpm-6.1.1-musl-glob-brace.patch
 Patch1:         rpm-6.1.1-libcxx-iterator.patch
 BuildRequires:  cc cmake ninja pkgconf lua popt zlib bzip2 xz zstd libarchive file sqlite libressl

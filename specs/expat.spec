@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        An XML parser library
 License:        MIT
 URL:            https://libexpat.github.io/
-Source0:        expat-2.11.0.tar.xz
+Source0:        https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz
 BuildRequires:  cc
 
 %description

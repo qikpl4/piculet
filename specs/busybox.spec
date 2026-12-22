@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        Size-optimized multi-call Unix utilities
 License:        GPL-2.0-only
 URL:            https://busybox.net/
-Source0:        busybox-1.38.0.tar.bz2
+Source0:        https://busybox.net/downloads/busybox-1.38.0.tar.bz2
 BuildRequires:  cc make
 
 %description

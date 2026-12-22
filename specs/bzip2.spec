@@ -5,7 +5,7 @@ AutoReqProv:    no
 Summary:        A file compression and decompression utility
 License:        BSD-4-Clause-like
 URL:            https://sourceware.org/bzip2/
-Source0:        bzip2-1.0.8.tar.gz
+Source0:        https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz
 BuildRequires:  cc
 
 %description
